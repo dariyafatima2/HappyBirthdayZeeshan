@@ -3,116 +3,86 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Happy Birthday Zeeshan 👑</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Cormorant+Garamond:ital@0;1&display=swap" rel="stylesheet">
+<title>5 Little Letters For Zeeshan</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{background:#050505;color:#fff;font-family:'Cormorant Garamond',serif;text-align:center;overflow-x:hidden}
-.gold{background:linear-gradient(180deg,#FFF6C9,#FFD700 40%,#B8860B 70%,#FFEC8B);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-.screen{display:none;min-height:100vh;padding:25px 16px;justify-content:center;align-items:center;flex-direction:column}
-.screen.active{display:flex;animation:fade .6s}
-@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
-.top-icons{font-size:58px;letter-spacing:8px;line-height:1}
-h1{font-family:'Playfair Display',serif;font-size:44px;line-height:1.05;margin:10px 0}
-h1 span{display:block}
-.date{border:1px solid #D4AF37;padding:9px 24px;border-radius:30px;color:#FFD700;letter-spacing:3px;font-family:'Playfair Display',serif;margin:12px 0}
-p.sub{color:#ddd;font-size:19px;line-height:1.6;font-style:italic;max-width:420px}
-button{background:linear-gradient(180deg,#FFE97A,#C9A227);color:#000;border:none;padding:14px 28px;border-radius:30px;font-family:'Playfair Display',serif;font-weight:700;font-size:16px;cursor:pointer;margin-top:18px;box-shadow:0 10px 25px rgba(212,175,55,.3)}
-.ghost{background:transparent;color:#FFD700;border:1px solid #D4AF37;box-shadow:none}
-.small{letter-spacing:4px;color:#D4AF37;font-size:11px;font-family:'Playfair Display',serif;text-transform:uppercase}
-/* Balloons */
-.balloon{position:fixed;font-size:42px;z-index:1;animation:float 3s ease-in-out infinite;opacity:.9}
-@keyframes float{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-14px) rotate(3deg)}}
-/* Envelopes like photo */
-.env-wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;margin-top:24px;max-width:520px}
-.env-card{width:148px;cursor:pointer;position:relative}
-.env-letter{width:112px;height:78px;background:#FFF8E1;border:2px solid #D4AF37;border-radius:8px;margin:0 auto -22px;position:relative;z-index:2;display:flex;align-items:center;justify-content:center;flex-direction:column;box-shadow:0 4px 15px rgba(0,0,0,.4);transform:rotate(-2deg)}
-.env-letter b{color:#8B6508;font-family:'Playfair Display',serif;font-size:13px}
-.env-letter small{color:#999;font-size:11px;font-style:italic}
-.env-body{width:148px;height:95px;background:linear-gradient(180deg,#FFF2C9,#F5D67A);border:2px solid #C9A227;border-radius:0 0 12px 12px;position:relative;overflow:hidden;box-shadow:0 8px 20px rgba(0,0,0,.4)}
-.env-body:before{content:'';position:absolute;top:0;left:0;right:0;height:48px;background:#E8C766;clip-path:polygon(0 0,50% 100%,100% 0)}
-.env-body:after{content:'♥';position:absolute;bottom:8px;left:50%;transform:translateX(-50%);color:#B8860B;font-size:18px}
-.env-label{margin-top:10px}
-.env-label b{color:#FFD700;font-family:'Playfair Display',serif;font-size:16px}
-.env-label span{display:block;color:#aaa;font-size:13px;font-style:italic}
-/* Letter open */
-.letter-box{background:#FFF8E1;color:#222;max-width:520px;width:100%;border-radius:14px;padding:28px 22px;text-align:left;border:4px double #C9A227;position:relative}
-.letter-box h2{color:#8B6508;text-align:center;font-family:'Playfair Display',serif}
-.letter-box p{line-height:1.85;font-size:18px;white-space:pre-line;margin-top:12px}
-.confetti{position:fixed;top:-10px;font-size:20px;animation:fall 2.5s linear forwards;z-index:99;pointer-events:none}
-@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:0}}
-.cake-big{font-size:72px;margin:8px 0}
+body{background:#000;color:#D4AF37;font-family:'Cormorant Garamond',serif}
+.wrap{max-width:480px;margin:0 auto;padding:20px 16px;text-align:center}
+.card{background:#0A0A0A;border:1.5px solid #D4AF37;border-radius:22px;padding:36px 24px;margin:16px auto;box-shadow:0 0 25px rgba(212,175,55,.25)}
+h1{font-family:'Playfair Display',serif;font-size:40px;line-height:1.15;color:#FFD700}
+h2{font-family:'Playfair Display',serif;font-size:30px;line-height:1.25;color:#FFD700}
+p{font-size:22px;line-height:1.6;margin-top:16px;color:#E8C979}
+.crown{font-size:52px;margin-bottom:6px}
+.btn{background:#D4AF37;color:#000;border:none;padding:16px 20px;border-radius:40px;font-size:21px;width:92%;cursor:pointer;margin-top:24px;font-family:'Cormorant Garamond',serif;font-weight:600}
+.screen{display:none}.screen.active{display:block}
+.env{max-width:440px;margin:20px auto 0;background:#111;border:1.5px solid #D4AF37;border-radius:16px;padding:26px 20px;text-align:center;position:relative}
+.env:before{content:'';position:absolute;top:0;left:0;right:0;height:70px;background:#1A1A1A;border-bottom:1px solid #D4AF37;clip-path:polygon(0 0,50% 100%,100% 0)}
+.seal{width:68px;height:68px;background:#D4AF37;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#000;font-size:28px;margin:38px auto 10px;cursor:pointer}
+.list-item{background:#0A0A0A;border:1.5px solid #D4AF37;border-radius:16px;padding:20px;display:flex;justify-content:space-between;align-items:center;margin:14px 0;text-align:left;cursor:pointer}
+.list-item b{font-size:23px;font-weight:500;line-height:1.3;color:#FFD700}
+.heart{width:52px;height:52px;min-width:52px;background:#D4AF37;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#000;font-size:20px}
 </style>
 </head>
 <body>
-<div class="balloon" style="left:12px;top:90px">🎈</div>
-<div class="balloon" style="right:12px;top:140px;animation-delay:.6s">🎈</div>
-<div class="balloon" style="left:18px;bottom:80px;animation-delay:1s">🎈</div>
-<div class="balloon" style="right:18px;bottom:140px;animation-delay:1.4s">🎈</div>
 
 <!-- PAGE 1 -->
-<div class="screen active" id="s1">
-  <div class="top-icons">👑</div>
-  <div class="small">Royal Surprise • For You</div>
-  <h1><span class="gold">Happy Birthday</span><span class="gold" style="font-size:56px">Zeeshan</span></h1>
-  <div class="cake-big">🎂</div>
-  <div class="date">✦ 30 NOVEMBER ✦</div>
-  <p class="sub">5 khaas envelopes hain tumhare liye...<br>Aik aik kar ke kholo, har ek me kuch khaas hai.</p>
-  <button onclick="celebrate();show('s2')">🎉 Open Your Surprise 🎉</button>
-  <p style="margin-top:14px;color:#888;font-size:13px">Made with love by Dariya Fatima ❤️</p>
+<div class="screen active" id="p1">
+<div class="wrap">
+<div class="card">
+<div class="crown">👑</div>
+<h1>5 Little<br>Letters<br><span style="font-size:32px">For Zeeshan</span></h1>
+<p>Some gifts are meant to be opened once...</p>
+<p>This one is meant to be opened throughout an entire year.</p>
+</div>
+<div class="env"><div class="seal" onclick="show('p2')">♥</div><h2>For Zeeshan</h2><p>Break The Seal & Open Your Gift</p></div>
+</div>
 </div>
 
-<!-- PAGE 2 - ENVELOPES -->
-<div class="screen" id="s2">
-  <div class="top-icons" style="font-size:38px">👑 🎂</div>
-  <h1 class="gold" style="font-size:30px">5 Royal Letters</h1>
-  <p class="sub" style="font-size:17px">Aik aik kar ke kholo...</p>
-  <div class="env-wrap">
-    <div class="env-card" onclick="openLetter(1)"><div class="env-letter"><b>Letter 1</b><small>for you</small></div><div class="env-body"></div><div class="env-label"><b>Letter 1</b><span>Click to Open</span></div></div>
-    <div class="env-card" onclick="openLetter(2)"><div class="env-letter"><b>Letter 2</b><small>for you</small></div><div class="env-body"></div><div class="env-label"><b>Letter 2</b><span>Click to Open</span></div></div>
-    <div class="env-card" onclick="openLetter(3)"><div class="env-letter"><b>Letter 3</b><small>for you</small></div><div class="env-body"></div><div class="env-label"><b>Letter 3</b><span>Click to Open</span></div></div>
-    <div class="env-card" onclick="openLetter(4)"><div class="env-letter"><b>Letter 4</b><small>for you</small></div><div class="env-body"></div><div class="env-label"><b>Letter 4</b><span>Click to Open</span></div></div>
-    <div class="env-card" onclick="openLetter(5)"><div class="env-letter"><b>Letter 5 ❤️</b><small>special</small></div><div class="env-body"></div><div class="env-label"><b>Letter 5</b><span>Last & Special</span></div></div>
-  </div>
-  <button class="ghost" onclick="show('s4')">Memories Gallery 📸</button>
-  <button onclick="celebrate()">🎊 Popper Chalao 🎊</button>
+<!-- PAGE 2 -->
+<div class="screen" id="p2">
+<div class="wrap"><div class="card">
+<h2>Before You<br>Begin...</h2>
+<p>Dear Zeeshan,</p>
+<p>If you're reading this, it means today is your birthday and these little letters have finally found their way to you.</p>
+<p>This isn't a gift to be opened all at once. Each letter has its own moment. Some are for the days you smile. Some are for the days life feels heavy. Some are simply there to remind you how loved and appreciated you are.</p>
+<p>Open them only when their moment arrives.</p>
+<p>I hope these little pieces stay with you throughout this year.</p>
+<p>With love, always.<br><b style="color:#FFD700">YOUR MUHTARMA</b></p>
+<button class="btn" onclick="show('p3')">Open My Little Letters</button>
+</div></div>
 </div>
 
-<!-- LETTER OPEN -->
-<div class="screen" id="s3">
-  <div style="font-size:42px">👑 🎂</div>
-  <div class="letter-box">
-    <h2 id="letterTitle">Letter 1 👑</h2>
-    <p id="letterText"></p>
-    <p style="text-align:right;margin-top:15px;font-style:italic;color:#8B6508">- Dariya Fatima ❤️</p>
-  </div>
-  <button class="ghost" onclick="show('s2')">⬅ Back to Letters</button>
+<!-- PAGE 3 LIST -->
+<div class="screen" id="p3">
+<div class="wrap">
+<h2>Choose The Moment Your Heart Needs</h2>
+<div id="list"></div>
+</div>
 </div>
 
-<!-- GALLERY -->
-<div class="screen" id="s4">
-  <div style="font-size:42px">👑</div>
-  <h1 class="gold" style="font-size:30px">Memories Gallery</h1>
-  <p class="sub">Tumhari photos yahan aayengi...</p>
-  <div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:18px">
-    <div style="width:140px;height:180px;background:#111;border:2px solid #D4AF37;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#D4AF37">Photo 1</div>
-    <div style="width:140px;height:180px;background:#111;border:2px solid #D4AF37;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#D4AF37">Photo 2</div>
-    <div style="width:140px;height:180px;background:#111;border:2px solid #D4AF37;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#D4AF37">Photo 3</div>
-  </div>
-  <button class="ghost" onclick="show('s2')">Back to Letters</button>
+<!-- PAGE 4 LETTER -->
+<div class="screen" id="p4">
+<div class="wrap"><div class="card">
+<button class="btn" style="margin-top:0" onclick="show('p3')">← Back to Envelopes</button>
+<h2 id="lt" style="margin-top:20px"></h2>
+<p id="lb" style="text-align:center"></p>
+<p>With love, always.<br><b style="color:#FFD700">YOUR MUHTARMA</b></p>
+</div></div>
 </div>
 
 <script>
+const data=[
+["Open when you miss me...","Zeeshan Shb, agar ye letter khol rahe ho to shayad tum mujhe miss kar rahe ho, aur main bhi tumhe miss kar rahi hun. Aankhein band karo aur socho hum sath bethe hain aur has rahe hain. Apna bohat zyada khayal rakha karo."],
+["Open when you need a hug...","Zeeshan Shb, agar is waqt main tumhare paas hoti to tumhe itna tight hug karti ke sara stress khatam ho jata. Is letter ko hi hug samajh lo. Tum akele nahi ho, main hamesha tumhare sath hun."],
+["Open when you're having a bad day...","Zeeshan Shb, bura din hamesha nahi rehta. Aaj bura hai to kal acha hoga. Tum strong ho, tumne pehle bhi har mushkil ko face kiya hai. Thora rest karo, aur yaad rakho koi hai jo tumhare liye hamesha dua karti hai."],
+["Open when you can't sleep...","Zeeshan Shb, neend nahi aa rahi? Chalo aankhein band karo... Socho hum dono ek achi si jagah bethe hain, koi tension nahi, bas sukoon hai. Ab gehra saans lo, aur so jao. Main yahin hun. Good night."],
+["Open on your next birthday...","Zeeshan Shb, Happy Birthday! Ek saal baad tum ye letter khol rahe ho. Dekha? Ek saal guzar gaya, par mera pyaar waisa hi hai, balke aur barh gaya hai. Agle saal bhi main yahin hongi, tumhare liye."]
+];
+let h='';data.forEach((d,i)=>{h+=`<div class="list-item" onclick="openL(${i})"><b>${d[0]}</b><div class="heart">♥</div></div>`});
+document.getElementById('list').innerHTML=h;
 function show(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
-const letters={
-1:"Happy Birthday Zeeshan! 👑🎂\n\nAaj tumhara din hai, aur main chahti hun ke ye din tumhare liye sab se khaas ho.\n\nTum bohat achay ho, aur tumhari har khushi meri khushi hai.\n\nAllah tumhe hamesha khush rakhe!",
-2:"Letter 2 - Tumhari Dosti\n\nTumhari dosti meri zindagi ki sab se pyari cheezon me se ek hai.\n\nTum hamesha aise hi khush raho.",
-3:"Letter 3 - Meri Yaad\n\nMujhe wo din yaad hai jab hum pehli baar baat ki thi...\n\nWo yaad aaj bhi dil me hai.",
-4:"Letter 4 - Tumhare Liye Dua\n\nMain hamesha tumhare liye dua karti hun ke tum kamyab ho, khush raho aur har manzil pao.",
-5:"Letter 5 - Last & Special ❤️\n\nZeeshan, tum special ho.\n\nYe 5 letters sirf shuruaat hain, meri har dua me tum ho.\n\nHappy Birthday Once Again! 👑✨🎂"
-};
-function openLetter(n){document.getElementById('letterTitle').innerText='Letter '+n+' 👑';document.getElementById('letterText').innerText=letters[n];show('s3');celebrate()}
-function celebrate(){const em=['🎉','✨','🎊','💛','⭐','🎈'];for(let i=0;i<40;i++){let d=document.createElement('div');d.className='confetti';d.innerText=em[Math.floor(Math.random()*em.length)];d.style.left=Math.random()*100+'vw';d.style.animationDelay=(Math.random()*0.5)+'s';document.body.appendChild(d);setTimeout(()=>d.remove(),3000)}}
+function openL(i){document.getElementById('lt').innerText=data[i][0];document.getElementById('lb').innerText=data[i][1];show('p4')}
 </script>
 </body>
 </html>
