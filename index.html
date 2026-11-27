@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Zeeshan 👑</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Georgia',serif}
+  body{background:#000;color:#fff;text-align:center}
+  .screen{display:none;min-height:100vh;padding:30px 18px;justify-content:center;align-items:center;flex-direction:column}
+  .screen.active{display:flex}
+  .gold{color:#FFD700}
+  .crown{font-size:70px}
+  h1{font-size:42px;line-height:1.1;margin:10px 0}
+  .date{border:1px solid #FFD700;padding:8px 22px;border-radius:30px;color:#FFD700;letter-spacing:3px;margin:12px 0;font-size:18px}
+  p.sub{color:#ddd;margin:10px 0 20px;line-height:1.6}
+  button{background:#FFD700;color:#000;border:none;padding:14px 28px;border-radius:30px;font-size:18px;font-weight:bold;cursor:pointer}
+  .envelopes{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:20px}
+  .env{width:145px;background:#111;border:2px solid #FFD700;border-radius:12px;padding:18px 10px;cursor:pointer}
+  .env .icon{font-size:48px}
+  .env b{color:#FFD700;display:block;margin-top:8px}
+  .env span{font-size:13px;color:#ccc}
+  .letter-box{background:#FFF8E1;color:#222;max-width:520px;width:100%;border-radius:15px;padding:25px 20px;text-align:left;border:4px double #C9A227}
+  .letter-box h2{color:#8B6508;text-align:center;margin-bottom:10px}
+  .letter-box p{line-height:1.8;font-size:16px;white-space:pre-line}
+  .back{margin-top:15px;background:#000;color:#FFD700;border:1px solid #FFD700}
+  .photos{display:flex;flex-wrap:wrap;justify-content:center;gap:15px;margin-top:20px}
+  .photo{width:140px;height:180px;border:3px solid #FFD700;border-radius:12px;display:flex;align-items:center;justify-content:center;background:#111;color:#FFD700;font-size:14px;padding:10px}
+</style>
+</head>
+<body>
+<div class="screen active" id="s1">
+  <div class="crown">👑</div>
+  <p style="letter-spacing:4px;color:#FFD700">ROYAL SURPRISE FOR YOU</p>
+  <h1><span class="gold">Happy Birthday</span><br><span class="gold">Zeeshan</span></h1>
+  <div class="date">✦ 30 NOVEMBER ✦</div>
+  <p class="sub">Black & Golden Royal Theme<br>Tumhare liye 5 khaas letters hain...</p>
+  <button onclick="show('s2')">Open Your Surprise 🎁</button>
+  <p style="margin-top:15px;color:#888;font-size:13px">Made with love by Dariya Fatima ❤️</p>
+</div>
+<div class="screen" id="s2">
+  <div class="crown" style="font-size:45px">👑</div>
+  <h1 class="gold" style="font-size:30px">5 Royal Letters</h1>
+  <p class="sub">Aik aik kar ke kholo, har letter me kuch khaas hai...</p>
+  <div class="envelopes">
+    <div class="env" onclick="openLetter(1)"><div class="icon">✉️</div><b>Letter 1</b><span>Click to Open</span></div>
+    <div class="env" onclick="openLetter(2)"><div class="icon">✉️</div><b>Letter 2</b><span>Click to Open</span></div>
+    <div class="env" onclick="openLetter(3)"><div class="icon">✉️</div><b>Letter 3</b><span>Click to Open</span></div>
+    <div class="env" onclick="openLetter(4)"><div class="icon">✉️</div><b>Letter 4</b><span>Click to Open</span></div>
+    <div class="env" onclick="openLetter(5)"><div class="icon">✉️</div><b>Letter 5</b><span>Last & Special</span></div>
+  </div>
+  <br><button onclick="show('s4')">Memories Gallery 📸</button>
+</div>
+<div class="screen" id="s3">
+  <div class="letter-box">
+    <h2 id="letterTitle">Letter 1 👑</h2>
+    <p id="letterText"></p>
+    <p style="text-align:right;margin-top:15px;font-style:italic">- Dariya Fatima ❤️</p>
+  </div>
+  <button class="back" onclick="show('s2')">⬅ Back to Letters</button>
+</div>
+<div class="screen" id="s4">
+  <h1 class="gold" style="font-size:30px">Memories Gallery</h1>
+  <p class="sub">Tumhari photos yahan aayengi...</p>
+  <div class="photos">
+    <div class="photo">Photo 1<br>Yahan aayegi</div>
+    <div class="photo">Photo 2<br>Yahan aayegi</div>
+    <div class="photo">Photo 3<br>Yahan aayegi</div>
+  </div>
+  <br><button onclick="show('s2')">Back to Letters</button>
+</div>
+<script>
+function show(id){
+  document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  window.scrollTo(0,0);
+}
+const letters = {
+  1: "Happy Birthday Zeeshan! 👑\n\nAaj tumhara din hai, aur main chahti hun ke ye din tumhare liye sab se khaas ho.\n\nTum bohat achay ho, aur tumhari har khushi meri khushi hai.\n\nAllah tumhe hamesha khush rakhe!",
+  2: "Letter 2 - Tumhari Dosti\n\nTumhari dosti meri zindagi ki sab se pyari cheezon me se ek hai.",
+  3: "Letter 3 - Meri Yaad\n\nMujhe wo din yaad hai jab hum pehli baar baat ki thi...",
+  4: "Letter 4 - Tumhare Liye Dua\n\nMain hamesha tumhare liye dua karti hun ke tum kamyab ho, khush raho aur har manzil pao.",
+  5: "Letter 5 - Last & Special ❤️\n\nZeeshan, tum special ho.\n\nYe 5 letters sirf shuruaat hain, meri har dua me tum ho.\n\nHappy Birthday Once Again! 👑✨"
+};
+function openLetter(n){
+  document.getElementById('letterTitle').innerText = 'Letter ' + n + ' 👑';
+  document.getElementById('letterText').innerText = letters[n];
+  show('s3');
+}
+</script>
+</body>
+</html>
