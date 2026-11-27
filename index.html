@@ -3,86 +3,132 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>5 Little Letters For Zeeshan</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{background:#000;color:#D4AF37;font-family:'Cormorant Garamond',serif}
-.wrap{max-width:480px;margin:0 auto;padding:20px 16px;text-align:center}
-.card{background:#0A0A0A;border:1.5px solid #D4AF37;border-radius:22px;padding:36px 24px;margin:16px auto;box-shadow:0 0 25px rgba(212,175,55,.25)}
-h1{font-family:'Playfair Display',serif;font-size:40px;line-height:1.15;color:#FFD700}
-h2{font-family:'Playfair Display',serif;font-size:30px;line-height:1.25;color:#FFD700}
-p{font-size:22px;line-height:1.6;margin-top:16px;color:#E8C979}
-.crown{font-size:52px;margin-bottom:6px}
-.btn{background:#D4AF37;color:#000;border:none;padding:16px 20px;border-radius:40px;font-size:21px;width:92%;cursor:pointer;margin-top:24px;font-family:'Cormorant Garamond',serif;font-weight:600}
-.screen{display:none}.screen.active{display:block}
-.env{max-width:440px;margin:20px auto 0;background:#111;border:1.5px solid #D4AF37;border-radius:16px;padding:26px 20px;text-align:center;position:relative}
-.env:before{content:'';position:absolute;top:0;left:0;right:0;height:70px;background:#1A1A1A;border-bottom:1px solid #D4AF37;clip-path:polygon(0 0,50% 100%,100% 0)}
-.seal{width:68px;height:68px;background:#D4AF37;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#000;font-size:28px;margin:38px auto 10px;cursor:pointer}
-.list-item{background:#0A0A0A;border:1.5px solid #D4AF37;border-radius:16px;padding:20px;display:flex;justify-content:space-between;align-items:center;margin:14px 0;text-align:left;cursor:pointer}
-.list-item b{font-size:23px;font-weight:500;line-height:1.3;color:#FFD700}
-.heart{width:52px;height:52px;min-width:52px;background:#D4AF37;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#000;font-size:20px}
-</style>
+<title>Happy Birthday, Zeeshan 👑</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
 
-<!-- PAGE 1 -->
-<div class="screen active" id="p1">
-<div class="wrap">
+<!-- WELCOME PAGE -->
+<section id="welcomePage" class="page active">
 <div class="card">
 <div class="crown">👑</div>
-<h1>5 Little<br>Letters<br><span style="font-size:32px">For Zeeshan</span></h1>
-<p>Some gifts are meant to be opened once...</p>
-<p>This one is meant to be opened throughout an entire year.</p>
+<h1>5 Little Letters</h1>
+<h2>For Zeeshan ❤️</h2>
+<p class="quote">
+Some gifts are meant to be opened once...
+<br><br>
+This one is meant to be opened
+throughout an entire year.
+</p>
+
+<div class="bigEnvelope" onclick="showIntro()">
+<div class="flap"></div>
+<div class="seal">❤</div>
+<div class="envelopeText">
+For Zeeshan
+<br>
+<span>Break The Seal
+&
+Open Your Gift ❤️</span>
 </div>
-<div class="env"><div class="seal" onclick="show('p2')">♥</div><h2>For Zeeshan</h2><p>Break The Seal & Open Your Gift</p></div>
+</div>
+</div>
+</section>
+
+<!-- INTRODUCTION -->
+<section id="introPage" class="page">
+<div class="paper">
+<h2>Before You Begin...</h2>
+<p>
+Dear Zeeshan,
+<br><br>
+If you're reading this, it means today is your birthday and these little letters have finally found their way to you.
+<br><br>
+This isn't a gift to be opened all at once.
+Each letter has its own moment.
+Some are for the days you smile.
+Some are for the days life feels heavy.
+Some are simply there to remind you how loved and appreciated you are.
+<br><br>
+Open them only when their moment arrives.
+<br><br>
+I hope these little pieces of my heart stay with you throughout this year.
+<br><br>
+With love, always.
+<br>
+<b>YOUR MUHTARMA ❤️</b>
+</p>
+<button onclick="showLetters()">
+Open My Little Letters ❤️
+</button>
+</div>
+</section>
+
+<!-- LETTER MENU - SIRF 5 -->
+<section id="lettersPage" class="page">
+<h2 class="title">
+Choose The Moment Your Heart Needs ❤️
+</h2>
+<div class="lettersGrid">
+<div class="envelope" onclick="openLetter(1)">
+<div class="wax">❤</div>
+<p>🤍 Open when you miss me...</p>
+</div>
+<div class="envelope" onclick="openLetter(2)">
+<div class="wax">❤</div>
+<p>💖 Open when you want to know why I like you...</p>
+</div>
+<div class="envelope" onclick="openLetter(3)">
+<div class="wax">❤</div>
+<p>🤗 Open when you need a hug...</p>
+</div>
+<div class="envelope" onclick="openLetter(4)">
+<div class="wax">❤</div>
+<p>🌧️ Open when you're having a bad day...</p>
+</div>
+<div class="envelope" onclick="openLetter(5)">
+<div class="wax">❤</div>
+<p>🎂 Open on your next birthday...</p>
+</div>
+</div>
+</section>
+
+<div id="letterContainer" class="page">
+<div class="paper">
+<button class="backBtn" onclick="backToLetters()">
+← Back to Envelopes
+</button>
+<div id="letterContent"></div>
 </div>
 </div>
 
-<!-- PAGE 2 -->
-<div class="screen" id="p2">
-<div class="wrap"><div class="card">
-<h2>Before You<br>Begin...</h2>
-<p>Dear Zeeshan,</p>
-<p>If you're reading this, it means today is your birthday and these little letters have finally found their way to you.</p>
-<p>This isn't a gift to be opened all at once. Each letter has its own moment. Some are for the days you smile. Some are for the days life feels heavy. Some are simply there to remind you how loved and appreciated you are.</p>
-<p>Open them only when their moment arrives.</p>
-<p>I hope these little pieces stay with you throughout this year.</p>
-<p>With love, always.<br><b style="color:#FFD700">YOUR MUHTARMA</b></p>
-<button class="btn" onclick="show('p3')">Open My Little Letters</button>
-</div></div>
-</div>
+<script src="script.js"></script>
 
-<!-- PAGE 3 LIST -->
-<div class="screen" id="p3">
-<div class="wrap">
-<h2>Choose The Moment Your Heart Needs</h2>
-<div id="list"></div>
+<section id="finalPage" class="page">
+<div class="paper">
+<h2>❤️ Happy Birthday Once Again ❤️</h2>
+<p>
+If you've reached this page...
+It means you've opened every little piece of my heart that I left for you.
+Maybe some letters made you smile.
+Maybe some made you laugh.
+Maybe some reminded you that someone believes in you more than you'll ever know.
+That was the only purpose of this gift.
+Whenever life feels heavy...
+Come back.
+Read them again.
+And remember...
+No matter where life takes us,
+I'll always pray for your happiness.
+Thank you for reading every little letter.
+❤️
+With all my love, always.
+<br><br>
+<b>YOUR MUHTARMA ❤️</b>
+</p>
 </div>
-</div>
+</section>
 
-<!-- PAGE 4 LETTER -->
-<div class="screen" id="p4">
-<div class="wrap"><div class="card">
-<button class="btn" style="margin-top:0" onclick="show('p3')">← Back to Envelopes</button>
-<h2 id="lt" style="margin-top:20px"></h2>
-<p id="lb" style="text-align:center"></p>
-<p>With love, always.<br><b style="color:#FFD700">YOUR MUHTARMA</b></p>
-</div></div>
-</div>
-
-<script>
-const data=[
-["Open when you miss me...","Zeeshan Shb, agar ye letter khol rahe ho to shayad tum mujhe miss kar rahe ho, aur main bhi tumhe miss kar rahi hun. Aankhein band karo aur socho hum sath bethe hain aur has rahe hain. Apna bohat zyada khayal rakha karo."],
-["Open when you need a hug...","Zeeshan Shb, agar is waqt main tumhare paas hoti to tumhe itna tight hug karti ke sara stress khatam ho jata. Is letter ko hi hug samajh lo. Tum akele nahi ho, main hamesha tumhare sath hun."],
-["Open when you're having a bad day...","Zeeshan Shb, bura din hamesha nahi rehta. Aaj bura hai to kal acha hoga. Tum strong ho, tumne pehle bhi har mushkil ko face kiya hai. Thora rest karo, aur yaad rakho koi hai jo tumhare liye hamesha dua karti hai."],
-["Open when you can't sleep...","Zeeshan Shb, neend nahi aa rahi? Chalo aankhein band karo... Socho hum dono ek achi si jagah bethe hain, koi tension nahi, bas sukoon hai. Ab gehra saans lo, aur so jao. Main yahin hun. Good night."],
-["Open on your next birthday...","Zeeshan Shb, Happy Birthday! Ek saal baad tum ye letter khol rahe ho. Dekha? Ek saal guzar gaya, par mera pyaar waisa hi hai, balke aur barh gaya hai. Agle saal bhi main yahin hongi, tumhare liye."]
-];
-let h='';data.forEach((d,i)=>{h+=`<div class="list-item" onclick="openL(${i})"><b>${d[0]}</b><div class="heart">♥</div></div>`});
-document.getElementById('list').innerHTML=h;
-function show(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
-function openL(i){document.getElementById('lt').innerText=data[i][0];document.getElementById('lb').innerText=data[i][1];show('p4')}
-</script>
 </body>
 </html>
