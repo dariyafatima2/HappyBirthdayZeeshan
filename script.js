@@ -88,6 +88,8 @@ Please, jo bhi bura hua, jo bhi many kaha ya kiya, us sab ke liye mujhy dil se m
 </p>
 `,
 
+};
+
 // ---------- OPEN LETTER ----------
 
 function openLetter(number){
